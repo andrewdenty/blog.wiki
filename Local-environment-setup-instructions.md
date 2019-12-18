@@ -78,4 +78,4 @@ It is possible to get round this by using the command bundle `$ exec jekyll serv
 
 In order to fix this entirely, you can update Jekyll by:
 1. Changing the Jekyll version in the Gemfile file in the repo
-2. Running `$ bundle update Jekyll`
+2. Running `$ bundle update jekyll`
