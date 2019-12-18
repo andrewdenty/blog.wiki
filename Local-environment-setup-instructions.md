@@ -37,6 +37,7 @@ Create or open the file `~/.zprofile` with the text editor nano using the n
 Once the file opens up in the Terminal window, add the following lines to the end of the file:
 
 `# Add Homebrew's executable directory to the front of the PATH`
+
 `export PATH=/usr/local/opt/ruby/bin:$PATH`
 
 The first line is a comment that will help you remember what this does if you open this file in the future.
