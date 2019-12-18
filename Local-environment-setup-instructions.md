@@ -28,7 +28,7 @@ More detailed instructions detailing this process are [here](https://www.digital
 
 
 ### Step 1
-Create or open the file `~/.bash_profile` with the text editor nano using the nano command:
+Create or open the file `~/.zprofile` with the text editor nano using the nano command:
 
 `$ nano ~/.zprofile`
 
