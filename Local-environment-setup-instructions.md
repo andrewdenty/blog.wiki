@@ -54,10 +54,12 @@ Finally, restart Terminal
 
 Once you have done this, the changes you have made to the PATH environment variable will take effect. They’ll be set correctly when you log in again in the future, as the `.zprofile` file is executed automatically when you open the Terminal app.
 
+Check the changes have taken effect with this command `which ruby`. The instance listed should be in the `/usr/local/opt/ruby/` folder.
+
 
 ## 4 Installing Jekyll
 
-Follow the instructions here [Jekyll on MacOS](https://jekyllrb.com/docs/installation/macos/). Pick up at the "Install Jekyll" section.
+Follow the instructions here [Jekyll on MacOS](https://jekyllrb.com/docs/installation/macos/). Pick up at the "**Install Jekyll**" section. Make sure you follow the instructions for a **local install**.
 
 One step in the guide is not obvious - but you need to add another line to the Path file (.zprofile) we edited earlier.
 
