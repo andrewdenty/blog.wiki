@@ -3,7 +3,8 @@
 ## 1 - Before Setting up the Jekyll environment:
 
 1. Install and setup GitHub and clone the blog repo.
-2. Install [VS Code](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwjN_v7zjL3mAhW0RxUIHQNDAfEQFjAAegQIDxAC&url=https%3A%2F%2Fcode.visualstudio.com%2F&usg=AOvVaw15O90sm1ios8AUpw56hCml). (Also install the [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) and [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify) extensions.)
+2. Switch the blog repo to the `gh-pages` branch.
+3. Install [VS Code](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwjN_v7zjL3mAhW0RxUIHQNDAfEQFjAAegQIDxAC&url=https%3A%2F%2Fcode.visualstudio.com%2F&usg=AOvVaw15O90sm1ios8AUpw56hCml). (Also install the [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) and [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify) extensions.)
 
 
 
